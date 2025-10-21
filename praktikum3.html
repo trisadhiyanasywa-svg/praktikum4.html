@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praktikum3</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #d4f1fa;
+        padding: 0;
+        margin: 0;
+      }
+
+      .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 300px;
+        height: 100vh;
+        background-color: #bed7dd;
+        color: #070321;
+        padding: 30px;
+        overflow-y: auto;
+      }
+
+      .sidebar h1 {
+        font-size: 24px;
+        margin-bottom: 30px;
+        border-bottom: 3px solid #0f0b27;
+        padding-bottom: 15px;
+      }
+
+      .sidebar img {
+        width: 50%;
+        border: 3px solid #070629;
+        margin-bottom: 15px;
+      }
+
+      .sidebar .info-item {
+        margin-bottom: 20px;
+      }
+
+      .sidebar .info-label {
+        font-size: 12px;
+        opacity: 0.8;
+        margin-bottom: 5px;
+      }
+
+      .sidebar .info-value {
+        font-size: 15px;
+        font-weight: bold;
+      }
+
+      .sidebar .social-links {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 2px solid rgba(17, 17, 76, 0.3);
+      }
+
+      .sidebar .social-links h3 {
+        font-size: 16px;
+        margin-bottom: 15px;
+      }
+
+      .sidebar .social-links a {
+        display: block;
+        padding: 12px;
+        margin-bottom: 10px;
+        background-color: #051d2a;
+        color: #cadce3;
+        text-decoration: none;
+        text-align: center;
+        border: 1px solid rgba(141, 179, 239, 0.3);
+        font-weight: bold;
+      }
+
+      .sidebar .social-links a:hover {
+        background-color: #060a1f;
+      }
+
+      .main-content {
+        margin-left: 300px;
+        padding: 0;
+      }
+
+      .content-block {
+        background-color: #85b1c5;
+        padding: 50px 60px;
+        border-bottom: 3px solid #d5ebf6;
+      }
+
+      .content-block h2 {
+        color: #010b21;
+        font-size: 28px;
+        margin-bottom: 25px;
+        border-left: 5px solid #e5f2fa;
+        padding-left: 15px;
+      }
+
+      .content-block p {
+        line-height: 1.8;
+        text-align: justify;
+        color: #050118;
+        font-size: 16px;
+        margin-bottom: 20px;
+      }
+
+      .video-block {
+        background-color: #90a6c0;
+        padding: 60px;
+        text-align: center;
+      }
+
+      .video-block video {
+        width: 70%;
+        max-width: 900px;
+        border: 4px solid #0f192b;
+        box-shadow: 0 10px 30px rgba(5, 9, 51, 0.3);
+      }
+
+      @media (max-width: 768px) {
+        .sidebar {
+          position: relative;
+          width: 50%;
+          height: auto;
+        }
+
+        .main-content {
+          margin-left: 0;
+        }
+
+        .content-block {
+          padding: 30px 20px;
+        }
+
+        .video-block {
+          padding: 30px 20px;
+        }
+
+        .video-block video {
+          width: 50%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sidebar">
+      <h1>Profile Information</h1>
+
+      <img src="IMG_8024.JPG" alt="IMG_8024.JPG" />
+
+      <div class="info-item">
+        <div class="info-label">Nama Lengkap</div>
+        <div class="info-value">Trisa Dhiya Nasywa</div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-label">NIM</div>
+        <div class="info-value">0110225049</div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-label">Program Studi</div>
+        <div class="info-value">Teknik Informatika</div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-label">Angkatan</div>
+        <div class="info-value">2025</div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-label">Email</div>
+        <div class="info-value">trisadhiyanasywa@gmail.com</div>
+      </div>
+
+      <div class="social-links">
+        <h3>Social Media</h3>
+        <a href="https://instagram.com/_macaroon.asy" target="_blank">Instagram</a>
+        <a href="https://github.com/_macaroon.asy" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <div class="content-block">
+        <h2>Husain Basyaiban</h2>
+        <p>Husain Basyaiban adalah seorang pendakwah muda dan konten kreator asal Indonesia yang populer melalui video dakwahnya di media sosial terutama TikTok.</p>
+        <p>Beliau lahir di Mekkah pada tanggal 12 Agustus 2002, merupakan putra dari Kiai Sufyan Bangkalan, dan kini aktif berdakwah dengan menggunakan gaya penyampaian yang relevan dengan anak muda.</p>
+      </div>
+
+      <div class="video-block">
+        <video src="Video Dakwah.mp4" controls></video>
+      </div>
+    </div>
+  </body>
+</html>
